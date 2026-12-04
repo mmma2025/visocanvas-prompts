@@ -1,3 +1,5 @@
+> 🚀 **We're LIVE on Product Hunt today!** If you enjoy these VisoCanvas workflows, we'd love your honest feedback on our launch page: **[VisoCanvas on Product Hunt →](https://www.producthunt.com/products/visocanvas?launch=visocanvas)**
+
 # VisoCanvas Prompts — Commercial AI Visual Design & Video Prompt Library
 
 > **Official Prompt Collection for [VisoCanvas](https://visocanvas.com)** — the browser-based AI Visual Design Studio & Rust/WASM Infinite Canvas with 4K image generation (Nano Banana Pro, GPT Image), Veo 3.1 & Omni AI video, 1-click hair-level background removal, 134 built-in design skills, and layered PSD export.
