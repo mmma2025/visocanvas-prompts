@@ -1,2 +1,83 @@
-# visocanvas-prompts
-Official commercial AI visual design &amp; video prompt library for VisoCanvas — AI Visual Design Studio &amp; Rust/WASM Infinite Canvas (https://visocanvas.com)
+# VisoCanvas Prompts — Commercial AI Visual Design & Video Prompt Library
+
+> **Official Prompt Collection for [VisoCanvas](https://visocanvas.com)** — the browser-based AI Visual Design Studio & Rust/WASM Infinite Canvas with 4K image generation (Nano Banana Pro, GPT Image), Veo 3.1 & Omni AI video, 1-click hair-level background removal, 134 built-in design skills, and layered PSD export.
+
+- 🌐 **Try VisoCanvas Free (20 Welcome + 10 Daily Credits)**: [https://visocanvas.com](https://visocanvas.com)
+- 💳 **Transparent Pay-As-You-Go Pricing (from $1.99, no subscription)**: [https://visocanvas.com/pricing](https://visocanvas.com/pricing)
+- 💬 **Discord Community**: [https://discord.gg/jaAYwfXXY6](https://discord.gg/jaAYwfXXY6)
+- 📣 **Telegram Community**: [https://t.me/visocanvas](https://t.me/visocanvas)
+
+---
+
+## 10 Production-Ready Commercial Prompt Templates
+
+Copy any template below into [VisoCanvas](https://visocanvas.com) (or any 4K image / video workflow) and replace the bracketed `[VARIABLES]`.
+
+### 1. Amazon Hero Product Listing (4K Commercial Studio)
+```text
+Ultra-clean commercial product hero photography of [PRODUCT], centered on a seamless matte [SURFACE MATERIAL] plinth, soft three-point studio key light with crisp specular highlights, subtle natural contact shadow, 85mm macro lens, f/8 edge-to-edge sharpness, zero text artifacts, 4K e-commerce main image composition.
+```
+
+### 2. Luxury Brand Identity & Packaging Flat-Lay
+```text
+Editorial brand identity flat-lay featuring [BRAND NAME] minimalist [PACKAGING TYPE] in matte obsidian black and warm champagne gold foil stamping, paired with textured cotton business cards and botanical accent shadows on travertine stone, overhead 90-degree camera angle, soft directional morning light, Hasselblad medium-format clarity.
+```
+
+### 3. 3D Isometric Product Render (SaaS / Hardware)
+```text
+Clean 3D isometric studio render of [PRODUCT / DEVICE], brushed anodized aluminum and frosted glass materials, subtle rim lighting against a deep neutral gradient backdrop, floating UI callout cards with soft depth of field, Octane Render aesthetic, ultra-sharp micro-bevels, 16:9 landing page hero framing.
+```
+
+### 4. High-Converting Meta / Instagram Performance Ad Poster
+```text
+Bold scroll-stopping social media campaign poster for [PRODUCT / OFFER], dynamic diagonal composition with clean negative space in the upper third for typography overlay, vibrant contrast lighting, crisp studio product cutout integrated into an energetic lifestyle scene, 4:5 vertical format, commercial art direction.
+```
+
+### 5. Editorial Fashion Lookbook (Consistent Lighting)
+```text
+High-fashion editorial lookbook portrait of a model wearing [GARMENT DESCRIPTION], shot in an architectural concrete courtyard during golden hour, natural wind movement in fabric, 50mm Leica Summilux rendering, subtle film grain, true-to-life skin texture and garment weave detail, 3:4 magazine layout.
+```
+
+### 6. Food & Beverage Splash Hero Shot
+```text
+High-speed commercial beverage photography of [DRINK / BOTTLE] bursting with crystal-clear ice cubes and fresh [FRUIT / GARNISH] splash frozen at 1/4000s shutter speed, crisp condensation droplets on glass, backlit amber studio glow, dark slate background, Michelin advertising quality.
+```
+
+### 7. Cinematic AI Video — Aerial Mythic Landscape (Veo 3.1 / Omni)
+```text
+Slow sweeping aerial drone shot gliding over mist-shrouded emerald karst peaks and cascading waterfalls at golden hour, [HERO SUBJECT] soaring gracefully across the sunlit valley, volumetric sunbeams piercing mountain fog, smooth 24fps cinema camera motion, anamorphic lens flare, IMAX color grading.
+```
+
+### 8. Cinematic AI Video — Product Turntable Reveal (9:16 Shorts/Reels)
+```text
+Smooth 360-degree motorized studio macro orbit around [PRODUCT] resting on dark wet obsidian stone, dramatic moving key light sweeping across metallic edges and glass reflections, subtle rising mist, crisp 4K commercial reveal pacing, 9:16 vertical framing with top safe area.
+```
+
+### 9. Architectural Interior Staging (Before → After)
+```text
+Photorealistic architectural interior redesign of a [ROOM TYPE] in contemporary warm minimalism, oak slat wall paneling, linen modular sofa, travertine coffee table, floor-to-ceiling windows casting soft afternoon light across micro-cement floors, 24mm tilt-shift architectural lens, Architectural Digest styling.
+```
+
+### 10. Multi-Shot Storyboard Grid (Campaign Pre-Visualization)
+```text
+Cohesive 4-panel cinematic storyboard sequence for a [BRAND / PRODUCT] launch film: Panel 1 wide establishing shot, Panel 2 intimate close-up of hands interacting with [PRODUCT], Panel 3 dramatic dynamic motion shot, Panel 4 clean hero end-frame; unified teal-and-warm-gold color palette, consistent subject identity across all four panels.
+```
+
+---
+
+## Workflow Tips on an Infinite Canvas
+
+1. **Generate at 1K to explore, upscale to 4K to ship**: Iterate quickly on composition, then lock the winning frame at 4K.
+2. **Compose multi-layer scenes visually**: Pair 1-click hair-level background removal with non-destructive canvas layers and export directly to **layered PSD** for final Photoshop handoff.
+3. **Keep brand references on the same board**: Pin your brand palette, typography sheet, and reference shots beside your generations so every asset stays visually consistent.
+
+---
+
+## Links & Community
+
+- **VisoCanvas Studio**: [https://visocanvas.com](https://visocanvas.com)
+- **YouTube Showcase**: [https://www.youtube.com/@visocanvas](https://www.youtube.com/@visocanvas)
+- **Discord**: [https://discord.gg/jaAYwfXXY6](https://discord.gg/jaAYwfXXY6)
+- **Telegram**: [https://t.me/visocanvas](https://t.me/visocanvas)
+
+*License: MIT — free to use, remix, and share in personal and commercial projects.*
