@@ -83,3 +83,16 @@ Cohesive 4-panel cinematic storyboard sequence for a [BRAND / PRODUCT] launch fi
 - **Telegram**: [https://t.me/visocanvas](https://t.me/visocanvas)
 
 *License: MIT — free to use, remix, and share in personal and commercial projects.*
+
+
+---
+
+## Specialized Studio Workflows & Comparisons
+
+Explore VisoCanvas's dedicated browser-native visual tools (pay-as-you-go from $1.99, zero monthly subscription, credits valid 12 months):
+
+- **3D Multi-Angle Camera & Dual-Light AI Relight Studio**: [https://visocanvas.com/ai-relight-3d-camera](https://visocanvas.com/ai-relight-3d-camera)
+- **4K Hair Cutout, 1-Click Layer Split & AI Object Remover**: [https://visocanvas.com/ai-object-remover-inpaint](https://visocanvas.com/ai-object-remover-inpaint)
+- **Browser-Native 2.6KB Rust/WASM Video Shot Breakdown**: [https://visocanvas.com/video-shot-breakdown](https://visocanvas.com/video-shot-breakdown)
+- **Pay-As-You-Go vs Subscription Comparison**: [https://visocanvas.com/compare](https://visocanvas.com/compare)
+- **Frequently Asked Questions & Technical Specs**: [https://visocanvas.com/faq](https://visocanvas.com/faq)
