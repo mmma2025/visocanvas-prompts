@@ -2,7 +2,7 @@
 
 # VisoCanvas Prompts — Commercial AI Visual Design & Video Prompt Library
 
-> **Official Prompt Collection for [VisoCanvas](https://visocanvas.com)** — the browser-based AI Visual Design Studio & Rust/WASM Infinite Canvas with 4K image generation (Nano Banana Pro, GPT Image), Veo 3.1 & Omni AI video, 1-click hair-level background removal, 134 built-in design skills, and layered PSD export.
+> **Official Prompt Collection for [VisoCanvas](https://visocanvas.com)** — the browser-based AI Visual Design Studio & Rust/WASM Infinite Canvas with 4K image generation ([Nano Banana 3](https://visocanvas.com/nano-banana-3), Nano Banana 2.1, GPT Image 2.5), [Direct-on-Canvas Box Region Editor](https://visocanvas.com/ai-region-editor), [AI Virtual Try-On](https://visocanvas.com/ai-virtual-try-on), Veo 3.1 Lite & Omni 1.2 AI video, 1-click hair-level background removal, 134 built-in design skills, and layered PSD export.
 
 - 🌐 **Try VisoCanvas Free (20 Welcome + 10 Daily Credits)**: [https://visocanvas.com](https://visocanvas.com)
 - 💳 **Transparent Pay-As-You-Go Pricing (from $1.99, no subscription)**: [https://visocanvas.com/pricing](https://visocanvas.com/pricing)
@@ -67,6 +67,18 @@ Cohesive 4-panel cinematic storyboard sequence for a [BRAND / PRODUCT] launch fi
 
 ---
 
+### 11. Nano Banana 3 Surgical Box Region Edit (Pixel-Lock)
+```text
+Edit ONLY inside the highlighted selection box: replace [TARGET OBJECT / TEXT] with [NEW DESIGN / MATERIAL / COPY], matching surrounding ambient lighting, perspective distortion, shadows, and surface grain. Leave every pixel outside the box 100% untouched.
+```
+
+### 12. Identity-Locked AI Fashion Virtual Try-On (2–6 Canvas Refs)
+```text
+Keep 100% of the model's facial identity, hairstyle, skin tone, and body proportions from Reference 1. Dress the model in the exact [GARMENT] from Reference 2 with realistic fabric drape, stitching, and natural folds, photographed in [LOCATION / LIGHTING], 85mm editorial lookbook photography.
+```
+
+---
+
 ## Workflow Tips on an Infinite Canvas
 
 1. **Generate at 1K to explore, upscale to 4K to ship**: Iterate quickly on composition, then lock the winning frame at 4K.
@@ -91,6 +103,9 @@ Cohesive 4-panel cinematic storyboard sequence for a [BRAND / PRODUCT] launch fi
 
 Explore VisoCanvas's dedicated browser-native visual tools (pay-as-you-go from $1.99, zero monthly subscription, credits valid 12 months):
 
+- **Nano Banana 3 Online (1K–4K & Nano Banana Pro Migration)**: [https://visocanvas.com/nano-banana-3](https://visocanvas.com/nano-banana-3)
+- **AI Box Region Editor with 100% Pixel-Lock Preservation**: [https://visocanvas.com/ai-region-editor](https://visocanvas.com/ai-region-editor)
+- **AI Virtual Try-On & Identity-Locked Fashion Lookbooks**: [https://visocanvas.com/ai-virtual-try-on](https://visocanvas.com/ai-virtual-try-on)
 - **3D Multi-Angle Camera & Dual-Light AI Relight Studio**: [https://visocanvas.com/ai-relight-3d-camera](https://visocanvas.com/ai-relight-3d-camera)
 - **4K Hair Cutout, 1-Click Layer Split & AI Object Remover**: [https://visocanvas.com/ai-object-remover-inpaint](https://visocanvas.com/ai-object-remover-inpaint)
 - **Browser-Native 2.6KB Rust/WASM Video Shot Breakdown**: [https://visocanvas.com/video-shot-breakdown](https://visocanvas.com/video-shot-breakdown)
