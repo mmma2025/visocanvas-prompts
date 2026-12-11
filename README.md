@@ -1,3 +1,21 @@
+## 🍌 Live Nano Banana 3 Box Outfit Swap & Veo 3.1 Showcase (0% Face Drift)
+
+Real 1-photo → 2-outfit swaps generated with **Nano Banana 3 + Pixel-Lock Box Region Editor** (100% identical face, hands & background) and animated into 9:16 cinema video with **Veo 3.1 Lite**:
+
+![Nano Banana 3 Paris Twilight Box Outfit Swap — Plain Sweater to Champagne Gold Sequin and Emerald Velvet Couture](https://visocanvas.com/landing/assets/cases/nb3_showcase/paris_night_outfit_swap_3panel.jpg)
+
+![Nano Banana 3 Monaco Rooftop Box Outfit Swap — White Tank to Crimson Liquid Silk and Black Satin Corset](https://visocanvas.com/landing/assets/cases/nb3_showcase/monaco_box_outfit_swap_3panel.jpg)
+
+- **Try Nano Banana 3 Free Online (No Subscription)**: https://visocanvas.com/nano-banana-3-free
+- **Nano Banana 3 Outfit Swap & Clothes Changer**: https://visocanvas.com/nano-banana-3-outfit-swap
+- **Veo 3.1 Lite Image-to-Video Studio**: https://visocanvas.com/veo-3-1-lite
+- **Nano Banana 3 vs Nano Banana Pro Migration**: https://visocanvas.com/nano-banana-3-vs-nano-banana-pro
+- **Google Flow Alternative (Infinite Canvas)**: https://visocanvas.com/google-flow-alternative
+- **Live Video Demos (YouTube Shorts)**: [Monaco Rooftop Swap](https://youtube.com/shorts/542rgEBLWIE) · [Paris Night Couture Swap](https://youtube.com/shorts/tl_Fl2PWptg)
+- **Engineering & Prompt Guides (Dev.to)**: [Pixel-Lock Box Region Architecture](https://dev.to/visocanvas/how-we-built-a-pixel-lock-ai-box-region-editor-on-html5-canvas-nano-banana-3-dual-image-spatial-3a44) · [Virtual Try-On 0% Face Drift Guide](https://dev.to/visocanvas/nano-banana-3-virtual-try-on-outfit-swap-guide-0-face-drift-with-box-region-editing-41nh)
+
+---
+
 > 🚀 **We're LIVE on Product Hunt today!** If you enjoy these VisoCanvas workflows, we'd love your honest feedback on our launch page: **[VisoCanvas on Product Hunt →](https://www.producthunt.com/products/visocanvas?launch=visocanvas)**
 
 # VisoCanvas Prompts — Commercial AI Visual Design & Video Prompt Library
